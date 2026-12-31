@@ -26,7 +26,12 @@ class PlayZDecryptionTests(unittest.TestCase):
         px_data.reverse()
         token = base64.b64encode(px_data).decode("ascii")
 
-        self.assertEqual(updater.decrypt_other(token), plaintext.decode("utf-8"))
+        for prefix in ("", "I="):
+            with self.subTest(prefix=prefix):
+                self.assertEqual(
+                    updater.decrypt_other(prefix + token),
+                    plaintext.decode("utf-8"),
+                )
 
 
 if __name__ == "__main__":

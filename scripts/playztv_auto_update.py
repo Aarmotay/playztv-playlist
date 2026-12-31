@@ -163,11 +163,15 @@ def decrypt_other(raw):
         return raw
 
     normalized_raw = ''.join(raw.split())
+    if normalized_raw.startswith("I="):
+        # Current events responses prepend this non-base64 wrapper marker.
+        normalized_raw = normalized_raw[2:]
 
     # Px.app: Base64 -> pair-swap -> reverse -> Base64 -> AES-CBC.
     px_error = None
     try:
-        px_data = bytearray(base64.b64decode(normalized_raw, validate=False))
+        px_input = normalized_raw + "=" * (-len(normalized_raw) % 4)
+        px_data = bytearray(base64.b64decode(px_input, validate=False))
         for i in range(0, len(px_data) - 1, 2):
             px_data[i], px_data[i + 1] = px_data[i + 1], px_data[i]
         px_data.reverse()
