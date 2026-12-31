@@ -41,6 +41,8 @@ KEY1 = bytes([98, 47, 49, 106, 109, 108, 53, 110, 107, 52, 120, 53, 107, 55, 112
 IV1  = bytes([49, 52, 110, 77, 107, 56, 109, 78, 53, 75, 108, 53, 75, 76, 55, 108])
 KEY2 = bytes([109, 53, 75, 108, 53, 110, 107, 52, 120, 75, 49, 107, 78, 55, 112, 78])
 IV2  = bytes([107, 53, 75, 52, 110, 77, 56, 109, 75, 108, 78, 76, 55, 108, 49, 53])
+PX_KEY = b"cz14RStkN01PVE5w"
+PX_IV = b"WTlEvckd2UR41sdk"
 
 SRC = "aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ"
 DST = "fFgGjJkKaApPbBmMoOzZeEnNcCdDrRqQtTvVuUxXhHiIwWyYlLsS"
@@ -161,6 +163,22 @@ def decrypt_other(raw):
         return raw
 
     normalized_raw = ''.join(raw.split())
+
+    # Px.app: Base64 -> pair-swap -> reverse -> Base64 -> AES-CBC.
+    px_error = None
+    try:
+        px_data = bytearray(base64.b64decode(normalized_raw, validate=False))
+        for i in range(0, len(px_data) - 1, 2):
+            px_data[i], px_data[i + 1] = px_data[i + 1], px_data[i]
+        px_data.reverse()
+        px_b64 = bytes(px_data)
+        px_b64 += b"=" * (-len(px_b64) % 4)
+        px_ciphertext = base64.b64decode(px_b64, validate=False)
+        px_result = aes_decrypt(px_ciphertext, PX_KEY, PX_IV).decode("utf-8").strip()
+        json.loads(px_result)
+        return px_result
+    except Exception as e:
+        px_error = e
 
     # ============================================================
     # PRIMARY FORMAT
@@ -388,6 +406,7 @@ def decrypt_other(raw):
             raise ValueError(
                 "Primary AES produced an empty result"
             )
+        json.loads(result)
 
         print("===== PRIMARY FORMAT SUCCEEDED =====\n")
 
@@ -446,6 +465,7 @@ def decrypt_other(raw):
             raise ValueError(
                 "Fallback AES produced an empty result"
             )
+        json.loads(result)
 
         print("===== FALLBACK FORMAT SUCCEEDED =====\n")
 
@@ -466,6 +486,8 @@ def decrypt_other(raw):
 
     raise RuntimeError(
         "Unable to decrypt PlayZTV response. "
+        f"Px.app format failed with "
+        f"{type(px_error).__name__}: {px_error}; "
         f"Primary format failed with "
         f"{type(primary_error).__name__}: {primary_error}; "
         f"fallback format failed with "
