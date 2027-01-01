@@ -84,18 +84,28 @@ The playlist will auto-update every hour — no need to refresh in Televizo (it'
 
 ### Encryption Pipeline (reverse-engineered from APK)
 
-PlayZ TV uses a multi-layer encryption scheme to hide its config files:
+PlayZ TV uses a multi-layer encryption scheme to hide its config files. The
+current server wraps large files (`events.txt`, `categories.txt`,
+`highlights.txt`) in an **outer envelope**, so the decoder tries the formats in
+app order and then unwraps the envelope and retries:
 
 ```
 Raw text file
-   ↓ Char substitution cipher (AbstractC3751a.m8614b)
-   ↓ Base64 decode
-   ↓ Base64 decode (double-encoded!)
-   ↓ AES-CBC decrypt (Key1/IV1)
-   = JSON config
+   ↓ Outer envelope: swap adjacent pairs → reverse → Base64 decode
+   ↓ must end with marker "BA@GB" → strip marker → inner token
+   ↓ retry formats below
+
+   1. Px.app   : Base64 → swap adjacent pairs → reverse → Base64 → AES-CBC (Px Key/IV)
+   2. Primary  : char substitution → Base64 → Base64 → AES-CBC (Key1/IV1)
+   3. Fallback : Base64 → AES-CBC (Key2/IV2)
+   4. XOR      : Base64 → repeating-key XOR (JSON or M3U playlist text)
+   = JSON config / M3U playlist
 ```
 
-The `app.txt` config uses a simpler scheme (direct base64 + AES Key2/IV2). All keys and IVs were extracted from the APK's `pa/C3262f.java` class.
+The `app.txt` config uses the simpler fallback format (direct base64 + AES
+Key2/IV2). All keys and IVs were extracted from the APK's `pa/C3262f.java`
+class; the outer envelope, XOR branch and category-XOR suffix (`K7mP2xQ9vL`)
+come from the CNCVerse `PlayZTVProvider` decoder.
 
 ### Stream Verification
 

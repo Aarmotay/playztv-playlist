@@ -82,6 +82,24 @@ encrypted_text (base64-like)
 
 The double-base64 encoding is unusual — it suggests the developer wanted to obfuscate the fact that AES is being used.
 
+### Layer 4: Current formats (2027-01)
+
+The server now serves `events.txt`, `categories.txt` and `highlights.txt` in an
+**outer envelope**, and some playlist categories use **XOR**. `decrypt_other()`
+now tries every format in app order, then unwraps the envelope and retries
+(ported from CNCVerse `PlayZTVProvider` / Sports-App-Apis `apps_codec.py`):
+
+| Order | Format | Steps |
+|---|---|---|
+| 1 | Px.app | Base64 → swap adjacent pairs → reverse → Base64 → AES-CBC (key `cz14RStkN01PVE5w`, iv `WTlEvckd2UR41sdk`) |
+| 2 | Primary | char substitution → Base64 → Base64 → AES-CBC (Key1/IV1) |
+| 3 | Fallback | Base64 → AES-CBC (Key2/IV2) |
+| 4 | XOR | Base64 → repeating-key XOR (`7hshXvxE74K7mP2xQ9vL`); output must be JSON or M3U |
+| 5 | Outer envelope | swap adjacent pairs → reverse → Base64 → must end with `BA@GB` → strip marker → retry 1-4 on the inner token |
+
+Channel/playlist XOR uses key = category `xorKey` + `K7mP2xQ9vL`
+(`playz_decrypt_category`). Plaintext JSON, XML and M3U pass through unchanged.
+
 ## Stream URL Format
 
 PlayZ TV stream URLs use a custom pipe-delimited format for HTTP headers:
