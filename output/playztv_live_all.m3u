@@ -1,8 +1,11 @@
 #EXTM3U
 # PlayZ TV Auto-Updated Playlist
-# Generated: 2026-09-24T05:19:52.838650+06:00
-# App version: 8
+# Generated: 2027-01-02T06:05:36.488471+06:00
+# App version: 9
 # Telegram: https://t.me/playztv
 # Mode: HLS-only (Televizo-friendly)
 # Filter: live | Unverified: included
-# Total entries: 0
+# Total entries: 1
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball | Utah Jazz vs Boston Celtics",🔴 ✗ Server 1 | Utah Jazz vs Boston Celtics | HD SERVER
+https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net

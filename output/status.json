@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-09-24T05:19:52.838840+06:00",
-  "last_updated_unix": 1790205592,
-  "api_url": "https://tourniquest.site/",
-  "app_version": "8",
+  "last_updated": "2027-01-02T06:05:36.502750+06:00",
+  "last_updated_unix": 1798848336,
+  "api_url": "https://india-bs.shop/",
+  "app_version": "9",
   "telegram": "https://t.me/playztv",
   "stats": {
-    "total_events": 0,
-    "total_streams": 0,
-    "verified_ok": 0,
-    "verified_failed": 0
+    "total_events": 78,
+    "total_streams": 214,
+    "verified_ok": 84,
+    "verified_failed": 130
   },
   "note": "Events only \u2014 no channels/categories included",
-  "verification_rate": "0%",
-  "run_duration_seconds": 1.7,
+  "verification_rate": "39.3%",
+  "run_duration_seconds": 68.1,
   "raw_playlist_urls": {
     "hls_only_verified": "output/playztv_hls_only.m3u",
     "hls_only_all": "output/playztv_hls_all.m3u",
@@ -22,5 +22,5 @@
     "upcoming_verified": "output/playztv_upcoming.m3u",
     "upcoming_all": "output/playztv_upcoming_all.m3u"
   },
-  "github_raw_base": "https://raw.githubusercontent.com/khadembd/playztv-playlist/main/output/"
+  "github_raw_base": "https://raw.githubusercontent.com/Aarmotay/playztv-playlist/main/output/"
 }
