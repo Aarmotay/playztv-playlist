@@ -1,18 +1,18 @@
 {
-  "last_updated": "2027-01-02T13:28:44.652960+06:00",
-  "last_updated_unix": 1798874924,
+  "last_updated": "2027-01-02T21:03:02.828151+06:00",
+  "last_updated_unix": 1798902182,
   "api_url": "https://india-bs.shop/",
   "app_version": "9",
   "telegram": "https://t.me/playztv",
   "stats": {
     "total_events": 95,
-    "total_streams": 188,
-    "verified_ok": 60,
-    "verified_failed": 128
+    "total_streams": 257,
+    "verified_ok": 118,
+    "verified_failed": 139
   },
   "note": "Events only \u2014 no channels/categories included",
-  "verification_rate": "31.9%",
-  "run_duration_seconds": 71.6,
+  "verification_rate": "45.9%",
+  "run_duration_seconds": 85.2,
   "raw_playlist_urls": {
     "hls_only_verified": "output/playztv_hls_only.m3u",
     "hls_only_all": "output/playztv_hls_all.m3u",

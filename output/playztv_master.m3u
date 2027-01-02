@@ -1,11 +1,11 @@
 #EXTM3U
 # PlayZ TV Auto-Updated Playlist
-# Generated: 2027-01-02T13:28:44.643657+06:00
+# Generated: 2027-01-02T21:03:02.817132+06:00
 # App version: 9
 # Telegram: https://t.me/playztv
 # Mode: All streams (HLS+DASH)
 # Filter: all | Unverified: excluded
-# Total entries: 60
+# Total entries: 118
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="WWE | DYNAMITE vs DYNAMITE ",⏳ ✓ Server 1 | DYNAMITE vs DYNAMITE  | TSN SPORTS AQ 
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
@@ -85,10 +85,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/
 #EXTINF:-1 tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Mixed Martial Arts | JOTKO vs MURADOV",✓ ✓ Server 2 | JOTKO vs MURADOV | RTL+ DE AQ 
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png" group-title="Tennis | ATP vs ATP ",✓ ✓ Server 1 | ATP vs ATP  | SKY TOP EVENT AQ
-https://fawah.pukadis.workers.dev/sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd|user-agent=(function(_0x268463,_0x4ce089){function _0x5835c9(_0x1c78aa,_0x3715e,_0x297530,_0xe6df6){return _0x3ae3(_0x37165e-0x1b2,_0x1c78aa)
-
-#EXTINF:-1 tvg-logo="https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png" group-title="Tennis | ATP vs ATP ",✓ ✓ Server 2 | ATP vs ATP  | FANCODE [IND]
+#EXTINF:-1 tvg-logo="https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png" group-title="Tennis | ATP vs ATP ",✓ ✓ Server 1 | ATP vs ATP  | FANCODE [IND]
 https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark" group-title="Mixed Martial Arts | LAPILUS vs McKEE",✓ ✓ Server 1 | LAPILUS vs McKEE | DAZN AQ 
@@ -145,44 +142,221 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.m
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="WWE | COLLISION vs COLLISION ",⏳ ✓ Server 1 | COLLISION vs COLLISION  | FOX SPORTS ES AQ 
 http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Cricket | D3 Trophy T20 vs D3 Trophy T20",⏳ ✓ Server 1 | D3 Trophy T20 vs D3 Trophy T20 | T SPORTS - AQ
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Cricket | D3 Trophy T20 vs D3 Trophy T20",⏳ ✓ Server 1 | D3 Trophy T20 vs D3 Trophy T20 | T SPORTS FHD
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Cricket | D3 Trophy T20 vs D3 Trophy T20",⏳ ✓ Server 2 | D3 Trophy T20 vs D3 Trophy T20 | T SPORTS HD
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Cricket | D3 Trophy T20 vs D3 Trophy T20",⏳ ✓ Server 3 | D3 Trophy T20 vs D3 Trophy T20 | T SPORTS - AQ
+https://dovomin.cyou/web713?x=.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark" group-title="Cricket | Sunrisers Eastern Cape vs Pretoria Capitals",⏳ ✓ Server 1 | Sunrisers Eastern Cape vs Pretoria Capitals | Server 1
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark" group-title="Cricket | Royal Challengers Bengaluru vs Mumbai Indians",⏳ ✓ Server 1 | Royal Challengers Bengaluru vs Mumbai Indians | Server 1
+http://193.47.62.44/hls/GFFFAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark" group-title="Cricket | Akcel United Kabul vs Kandahar Warriors",⏳ ✓ Server 1 | Akcel United Kabul vs Kandahar Warriors | PlayZ TV Live
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark" group-title="Cricket | India vs Zimbabwe",⏳ ✓ Server 1 | India vs Zimbabwe | Server 1
+https://dovomin.cyou/web715?x=.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Liverpool FC vs Coventry City",✓ ✓ Server 1 | Liverpool FC vs Coventry City | FUBO SPORTS - AQ
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Liverpool FC vs Coventry City",✓ ✓ Server 2 | Liverpool FC vs Coventry City | SKY SPORT MIX - AQ
+http://193.47.62.50/hls/GFFFAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Liverpool FC vs Coventry City",✓ ✓ Server 3 | Liverpool FC vs Coventry City | STAN SPORTS FHD
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Liverpool FC vs Coventry City",✓ ✓ Server 4 | Liverpool FC vs Coventry City | PlayZTV Live
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Liverpool FC vs Coventry City",✓ ✓ Server 5 | Liverpool FC vs Coventry City | HD SERVER
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Liverpool FC vs Coventry City",✓ ✓ Server 6 | Liverpool FC vs Coventry City | LOW SERVER
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Nottingham Forest vs Fulham",✓ ✓ Server 1 | Nottingham Forest vs Fulham | FUBO SPORTS - AQ
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Nottingham Forest vs Fulham",✓ ✓ Server 2 | Nottingham Forest vs Fulham | STAN SPORTS FHD
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Nottingham Forest vs Fulham",✓ ✓ Server 3 | Nottingham Forest vs Fulham | PlayZTV Live
+https://dovomin.cyou/web712?x=.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 1 | Brighton & Hove Albion vs Manchester United | FUBO SPORTS - AQ
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 2 | Brighton & Hove Albion vs Manchester United | FOX SPORTS ES AQ 
+http://148.135.207.7:2082/live/ksomak/ksomk/3.ts
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 3 | Brighton & Hove Albion vs Manchester United | SKY SPORTS EPL EN AQ 
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 4 | Brighton & Hove Albion vs Manchester United | STAN SPORTS FHD
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 5 | Brighton & Hove Albion vs Manchester United | PLAYZ TV LIVE 
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 6 | Brighton & Hove Albion vs Manchester United | STAN SPORTS [FHD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 7 | Brighton & Hove Albion vs Manchester United | STAN SPORTS AQ (AUS) 
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 8 | Brighton & Hove Albion vs Manchester United | HD SERVER
+http://193.47.62.44/hls/GFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 9 | Brighton & Hove Albion vs Manchester United | BeIN Arabic HD
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brighton & Hove Albion vs Manchester United",✓ ✓ Server 10 | Brighton & Hove Albion vs Manchester United | BeIN Arabic FHD 
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Arsenal vs Ipswich Town",✓ ✓ Server 1 | Arsenal vs Ipswich Town | FUBO SPORTS - AQ
+http://193.47.62.41/hls/GFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Arsenal vs Ipswich Town",✓ ✓ Server 2 | Arsenal vs Ipswich Town | SKY SPORTS (DE/EN)
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Arsenal vs Ipswich Town",✓ ✓ Server 3 | Arsenal vs Ipswich Town | PlayZTV Live
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Arsenal vs Ipswich Town",✓ ✓ Server 4 | Arsenal vs Ipswich Town | HD SERVER
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798904849-0-0-f6d4190e2c54bab447cd0e266e0852ca&token=f30ea543ca63b4ad&device=4&platform=rrty|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Arsenal vs Ipswich Town",✓ ✓ Server 5 | Arsenal vs Ipswich Town | LOW SERVER
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brentford vs Crystal Palace",✓ ✓ Server 1 | Brentford vs Crystal Palace | FUBO SPORTS - AQ
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brentford vs Crystal Palace",✓ ✓ Server 2 | Brentford vs Crystal Palace | PlayZTV Live
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brentford vs Crystal Palace",✓ ✓ Server 3 | Brentford vs Crystal Palace | HD SERVER
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",🔴 ✓ Server 1 | Cagliari vs Genoa | BeIN Sports - AQ 
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Brentford vs Crystal Palace",✓ ✓ Server 4 | Brentford vs Crystal Palace | LOW SERVER
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football | Sunderland vs Hull City",✓ ✓ Server 1 | Sunderland vs Hull City | FUBO SPORTS - AQ
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Monza vs AC Milan",🔴 ✓ Server 1 | Monza vs AC Milan | Server 1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ffgsjok5gc/out/v1/e728d7101d664a3e933670df56342d4c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 1 | Cagliari vs Genoa | PARAMOUNT+ EN/IT AQ 
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 2 | Cagliari vs Genoa | FUBO SPORTS EN AQ 
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rf8snex3nk/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 3 | Cagliari vs Genoa | DAZN IT AQ 
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 4 | Cagliari vs Genoa | BEIN SPORTS EN AQ
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8ch9zhcuzf/out/v1/fe77d42998584df2901fa43548fa4459/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 5 | Cagliari vs Genoa | SPORT 1 CZ FHD
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 6 | Cagliari vs Genoa | CBS SPORTS EN AQ 
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Cagliari vs Genoa",✓ ✓ Server 7 | Cagliari vs Genoa | PlayZ TV TV+ HD
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Inter vs Sassuolo",⏳ ✓ Server 1 | Inter vs Sassuolo | Server 1
+http://193.47.62.55/hls/KK111AAAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Fiorentina vs Lazio",✓ ✓ Server 1 | Fiorentina vs Lazio | PARAMOUNT+ - AQ
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/o8h3fhswy7/out/v1/c1ee91c21a2647bb80aa4632df265b65/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Fiorentina vs Lazio",✓ ✓ Server 2 | Fiorentina vs Lazio | FUBO SPORTS - AQ
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Fiorentina vs Lazio",✓ ✓ Server 3 | Fiorentina vs Lazio | BeIN Sports - AQ
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Fiorentina vs Lazio",✓ ✓ Server 4 | Fiorentina vs Lazio | PEACOCK TV (ES)
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Fiorentina vs Lazio",✓ ✓ Server 5 | Fiorentina vs Lazio | DAZN ITALIA - AQ
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tmeijfvwqx/out/v1/472803c0b6f44b1c93fd954625fc71d7/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Fiorentina vs Lazio",✓ ✓ Server 6 | Fiorentina vs Lazio | PlayZTV Live
+http://193.47.62.55/hls/KK111AAAAAQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",✓ ✓ Server 1 | Torino vs Venezia | FUBO SPORTS - AQ
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",⏳ ✓ Server 1 | Torino vs Venezia | Server 1
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",✓ ✓ Server 2 | Torino vs Venezia | DAZN ITALIA - AQ
+https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",✓ ✓ Server 3 | Torino vs Venezia | PEACOCK TV (ES)
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",✓ ✓ Server 4 | Torino vs Venezia | PlayZTV Live
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",✓ ✓ Server 5 | Torino vs Venezia | HD SERVER
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Torino vs Venezia",✓ ✓ Server 6 | Torino vs Venezia | LOW SERVER
+https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football | AS Monaco vs OGC Nice",🔴 ✓ Server 1 | AS Monaco vs OGC Nice | Server 1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football | Stade Brestois vs Olympique de Marseille",✓ ✓ Server 1 | Stade Brestois vs Olympique de Marseille | Server 1
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Levante UD vs Valencia",✓ ✓ Server 1 | Levante UD vs Valencia | TSN SPORTS +
+http://193.47.62.55/hls/KK111AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Rayo Vallecano vs Atlético Madrid",✓ ✓ Server 1 | Rayo Vallecano vs Atlético Madrid | D SPORTS FHD
 https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Levante UD vs Valencia",⏳ ✓ Server 1 | Levante UD vs Valencia | BeIN Sports - AQ
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Rayo Vallecano vs Atlético Madrid",✓ ✓ Server 2 | Rayo Vallecano vs Atlético Madrid | beIN LaLiga FHD
+https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Rayo Vallecano vs Atlético Madrid",✓ ✓ Server 3 | Rayo Vallecano vs Atlético Madrid | ESPN DEPORTES ALT
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Rayo Vallecano vs Atlético Madrid",🔴 ✓ Server 1 | Rayo Vallecano vs Atlético Madrid | BeIN Sports - AQ
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Rayo Vallecano vs Atlético Madrid",✓ ✓ Server 4 | Rayo Vallecano vs Atlético Madrid | HD QUALITY
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Real Sociedad vs Osasuna",⏳ ✓ Server 1 | Real Sociedad vs Osasuna | Server 1
-http://193.47.62.50/hls/BUUUAAAAFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Hockey | Czechia U20 vs Sweden U20",🔴 ✓ Server 1 | Czechia U20 vs Sweden U20 | Server 1
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football | Eibar vs Real Sociedad B",🔴 ✓ Server 1 | Eibar vs Real Sociedad B | LALIGA HYPEMOTION ES - AQ 
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football | Jacksonville Jaguars vs Washington Commanders",⏳ ✓ Server 1 | Jacksonville Jaguars vs Washington Commanders | Server 1
+https://live1080.nyxelledgepipeline.com/live/channel13.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football | Eibar vs Real Sociedad B",🔴 ✓ Server 2 | Eibar vs Real Sociedad B | PlayZ TV Live
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football | Wisconsin Badgers vs Oklahoma Sooners",✓ ✓ Server 1 | Wisconsin Badgers vs Oklahoma Sooners | Server 1
+http://193.47.62.55/hls/KK111AAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football | Girona FC vs CE Sabadell",⏳ ✓ Server 1 | Girona FC vs CE Sabadell | Server 1
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Carolina Hurricanes vs Nashville Predators",⏳ ✓ Server 1 | Carolina Hurricanes vs Nashville Predators | Server 1
 https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Tennis | United Cup vs United Cup",✓ ✓ Server 1 | United Cup vs United Cup | SKY TENNIS AQ
-https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Dallas Stars vs Chicago Blackhawks",⏳ ✓ Server 1 | Dallas Stars vs Chicago Blackhawks | Server 1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Tennis | United Cup vs United Cup",✓ ✓ Server 2 | United Cup vs United Cup | SKY TOP EVENT AQ
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Columbus Blue Jackets vs Boston Bruins",⏳ ✓ Server 1 | Columbus Blue Jackets vs Boston Bruins | Server 1
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Minnesota Wild vs St. Louis Blues",⏳ ✓ Server 1 | Minnesota Wild vs St. Louis Blues | Server 1
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Tennis | United Cup vs United Cup",✓ ✓ Server 3 | United Cup vs United Cup | SONYLIV ENG - AQ
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Detroit Red Wings vs Edmonton Oilers",🔴 ✓ Server 1 | Detroit Red Wings vs Edmonton Oilers | Server 1
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Washington Capitals vs Ottawa Senators",⏳ ✓ Server 1 | Washington Capitals vs Ottawa Senators | Server 1
 https://live.msnetworks.net/ten-sports/master.m3u8

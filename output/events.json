@@ -1726,8 +1726,8 @@
           "hasVpnDetection": true,
           "customUa": false
         },
-        true,
-        "OK (MPD valid)"
+        false,
+        "HTTP 429"
       ],
       [
         {
@@ -3106,7 +3106,7 @@
           "customUa": false
         },
         true,
-        "OK (master+variant, segment check skipped)"
+        "OK (master+variant+segment)"
       ],
       [
         {
@@ -3304,28 +3304,10 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TGl2ZXJwb29sJTIwRkMlMjB2cyUyMENvdmVudHJ5JTIwQ2l0eQ==\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Tm90dGluZ2hhbSUyMEZvcmVzdCUyMHZzJTIwRnVsaGFt\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "TNT SPORTS - AQ",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
           "scheme": 0,
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "api": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490",
           "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
@@ -3333,6 +3315,34 @@
         },
         true,
         "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SKY SPORT MIX - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "STAN SPORTS FHD",
+          "link": "https://dovomin.cyou/web713?x=.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
       ]
     ]
   },
@@ -3358,9 +3368,14 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QXJzZW5hbCUyMHZzJTIwSXBzd2ljaCUyMFRvd24=\",\"type\":\"sp\"}"
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63873\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
         "invalid URL"
@@ -3389,12 +3404,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QnJlbnRmb3JkJTIwdnMlMjBDcnlzdGFsJTIwUGFsYWNl\",\"type\":\"sp\"}"
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (media playlist)"
       ]
     ]
   },
@@ -3420,12 +3440,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U3VuZGVybGFuZCUyMHZzJTIwSHVsbCUyMENpdHk=\",\"type\":\"sp\"}"
+          "name": "LOW SERVER",
+          "link": "http://193.47.62.44/hls/GFFFAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (media playlist)"
       ]
     ]
   },
@@ -3457,12 +3482,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TW9uemElMjB2cyUyMEFDJTIwTWlsYW4=\",\"type\":\"sp\"}"
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "scheme": 0,
+          "api": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -3488,17 +3518,17 @@
     "_verified": [
       [
         {
-          "name": "BeIN Sports - AQ ",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?",
+          "name": "STAN SPORTS FHD",
+          "link": "https://dovomin.cyou/web715?x=.m3u8",
           "scheme": 0,
-          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "api": "",
           "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
           "customUa": false
         },
         true,
-        "OK (MPD valid)"
+        "OK (media playlist)"
       ]
     ]
   },
@@ -3526,9 +3556,14 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=SW50ZXIlMjB2cyUyMFNhc3N1b2xv\",\"type\":\"sp\"}"
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63874\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
         "invalid URL"
@@ -3536,7 +3571,6 @@
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Premier League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
@@ -3544,32 +3578,173 @@
     "teamBName": "Coventry City",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-    "date": "02/01/2027",
-    "time": "15:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:20:00",
     "links": "pro/UHJlbWllciBMZWFndWUtTGl2ZXJwb29sIEZDLXZzLUNvdmVudHJ5IENpdHkxNzk4NzA1NTQ3NzMz.txt",
+    "time": "15:00:00",
+    "date": "02/01/2027",
+    "end_time": "17:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "FUBO SPORTS - AQ",
+      "SKY SPORT MIX - AQ",
+      "STAN SPORTS FHD",
+      "PlayZTV Live",
+      "HD SERVER",
+      "LOW SERVER"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TGl2ZXJwb29sJTIwRkMlMjB2cyUyMENvdmVudHJ5JTIwQ2l0eQ==\",\"type\":\"sp\"}"
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+        "scheme": 0,
+        "api": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SKY SPORT MIX - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "STAN SPORTS FHD",
+        "link": "https://dovomin.cyou/web713?x=.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63873\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW SERVER",
+        "link": "http://193.47.62.44/hls/GFFFAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmlvcmVudGluYSUyMHZzJTIwTGF6aW8=\",\"type\":\"sp\"}"
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "LOW SERVER",
+          "link": "http://193.47.62.50/hls/GFFFAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS EN AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "TNT SPORTS EN AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "scheme": 0,
+          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "scheme": 0,
+          "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SKY SPORT PL DE AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Premier League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
@@ -3577,27 +3752,144 @@
     "teamBName": "Fulham",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-    "date": "02/01/2027",
-    "time": "15:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:20:00",
     "links": "pro/UHJlbWllciBMZWFndWUtTm90dGluZ2hhbSBGb3Jlc3QtdnMtRnVsaGFtMTc5ODcwNTU0NzczMw.txt",
+    "time": "15:00:00",
+    "date": "02/01/2027",
+    "end_time": "17:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "FUBO SPORTS - AQ",
+      "STAN SPORTS FHD",
+      "PlayZTV Live",
+      "HD SERVER",
+      "LOW SERVER"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Tm90dGluZ2hhbSUyMEZvcmVzdCUyMHZzJTIwRnVsaGFt\",\"type\":\"sp\"}"
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+        "scheme": 0,
+        "api": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "STAN SPORTS FHD",
+        "link": "https://dovomin.cyou/web715?x=.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63874\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW SERVER",
+        "link": "http://193.47.62.50/hls/GFFFAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QVMlMjBSb21hJTIwdnMlMjBGcm9zaW5vbmU=\",\"type\":\"sp\"}"
+          "name": "FOX SPORTS ES AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SKY SPORTS EPL EN AQ ",
+          "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (master+variant+segment)"
+      ],
+      [
+        {
+          "name": "STAN SPORTS FHD",
+          "link": "https://dovomin.cyou/web712?x=.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "PLAYZ TV LIVE ",
+          "link": "https://chatgpt.hereisman.net/playlist/63868/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "invalid URL"
+        "HTTP 405"
+      ],
+      [
+        {
+          "name": "PLAYZ TV FHD",
+          "link": "https://pull.fmp.live/live/live_66793_lud.m3u8?auth_key=1798899508-0-0-ca8e9715caa229441b5f0adb5aa1cbf9",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 404"
       ]
     ]
   },
@@ -3619,14 +3911,168 @@
     "priority": -1,
     "strokeColor": "#33FFFFFF",
     "link_names": [
-      "TNT SPORTS - AQ"
+      "FUBO SPORTS EN AQ ",
+      "TNT SPORTS EN AQ",
+      "FUBO SPORTS - AQ",
+      "SKY SPORT PL DE AQ ",
+      "FOX SPORTS ES AQ ",
+      "SKY SPORTS EPL EN AQ ",
+      "STAN SPORTS FHD",
+      "PLAYZ TV LIVE ",
+      "PLAYZ TV FHD",
+      "STAN SPORTS [FHD]",
+      "STAN SPORTS AQ (AUS) ",
+      "HD SERVER",
+      "BeIN Arabic HD",
+      "LOW SERVER",
+      "BeIN Arabic FHD "
     ],
     "_streams": [
       {
-        "name": "TNT SPORTS - AQ",
+        "name": "FUBO SPORTS EN AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "TNT SPORTS EN AQ",
         "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
         "scheme": 0,
         "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+        "scheme": 0,
+        "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SKY SPORT PL DE AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "FOX SPORTS ES AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SKY SPORTS EPL EN AQ ",
+        "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "STAN SPORTS FHD",
+        "link": "https://dovomin.cyou/web712?x=.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PLAYZ TV LIVE ",
+        "link": "https://chatgpt.hereisman.net/playlist/63868/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PLAYZ TV FHD",
+        "link": "https://pull.fmp.live/live/live_66793_lud.m3u8?auth_key=1798899508-0-0-ca8e9715caa229441b5f0adb5aa1cbf9",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "STAN SPORTS [FHD]",
+        "link": "",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "{\"url\":\"\",\"api\":\"https:\\/\\/streamer.st\\/embed\\/brighton--hove-albion-vs-manchester-united-34603\",\"type\":\"embed\",\"link_key\":\"playback_url\",\"default_string\":\"9HY(#b1q6\",\"request_type\":\"get\",\"request_body_type\":\"text\",\"ip_api\":\"https:\\/\\/api.ipify.org\\/\"}",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "STAN SPORTS AQ (AUS) ",
+        "link": "https://fastlylive.stan.video/out/v1/live/live-8669566B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b38e944061a6b38e23c0750a4c5d5dde8b545469b960e9fe25ec43a190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363639353636422f43454e437848443a000111700058200e3af260b5561ef52641a739dc46f75c674395dcdc6334e4c7597e5fdf272d0e",
+        "scheme": 0,
+        "api": "6fdde31a1ffe3e2a84c4a2af681ba467:fb10757d475f504a76933326cea7d4b0",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798895707-0-0-8b53b5f765421eb92da56068a694809e&token=e9ff46466842477b&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "BeIN Arabic HD",
+        "link": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW SERVER",
+        "link": "http://193.47.62.59/hls/GFFF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "BeIN Arabic FHD ",
+        "link": "http://148.135.207.7:2082/live/ksomak/ksomk/3.ts",
+        "scheme": 0,
+        "api": "",
         "tokenApi": "",
         "hasHeader": false,
         "hasVpnDetection": false,
@@ -3636,17 +4082,217 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VG9yaW5vJTIwdnMlMjBWZW5lemlh\",\"type\":\"sp\"}"
+          "name": "STAN SPORTS AQ (AUS) ",
+          "link": "https://fastlylive.stan.video/out/v1/live/live-8669566B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b38e944061a6b38e23c0750a4c5d5dde8b545469b960e9fe25ec43a190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363639353636422f43454e437848443a000111700058200e3af260b5561ef52641a739dc46f75c674395dcdc6334e4c7597e5fdf272d0e",
+          "scheme": 0,
+          "api": "6fdde31a1ffe3e2a84c4a2af681ba467:fb10757d475f504a76933326cea7d4b0",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 403"
+      ],
+      [
+        {
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798895707-0-0-8b53b5f765421eb92da56068a694809e&token=e9ff46466842477b&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 403"
+      ],
+      [
+        {
+          "name": "BeIN Arabic HD",
+          "link": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (master+variant+segment)"
+      ],
+      [
+        {
+          "name": "LOW SERVER",
+          "link": "http://193.47.62.59/hls/GFFF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 404"
+      ],
+      [
+        {
+          "name": "BeIN Arabic FHD ",
+          "link": "http://148.135.207.7:2082/live/ksomak/ksomk/3.ts",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (HTTP 200)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+          "scheme": 0,
+          "api": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SKY SPORTS (DE/EN)",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "CAZE TV FHD",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63875\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
         "invalid URL"
+      ],
+      [
+        {
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "BeIN Arabic HD ",
+          "link": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (master+variant+segment)"
+      ],
+      [
+        {
+          "name": "LOW SERVER",
+          "link": "http://193.47.62.44/hls/GFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+          "scheme": 0,
+          "api": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63876\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
       ]
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Premier League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
@@ -3654,32 +4300,193 @@
     "teamBName": "Ipswich Town",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
-    "date": "02/01/2027",
-    "time": "15:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:20:00",
     "links": "pro/UHJlbWllciBMZWFndWUtQXJzZW5hbC12cy1JcHN3aWNoIFRvd24xNzk4NzA1NTQ3NzMz.txt",
+    "time": "15:00:00",
+    "date": "02/01/2027",
+    "end_time": "17:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "FUBO SPORTS - AQ",
+      "SKY SPORTS (DE/EN)",
+      "CAZE TV FHD",
+      "PlayZTV Live",
+      "HD SERVER",
+      "BeIN Arabic HD ",
+      "LOW SERVER"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QXJzZW5hbCUyMHZzJTIwSXBzd2ljaCUyMFRvd24=\",\"type\":\"sp\"}"
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+        "scheme": 0,
+        "api": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SKY SPORTS (DE/EN)",
+        "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "CAZE TV FHD",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63875\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "BeIN Arabic HD ",
+        "link": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW SERVER",
+        "link": "http://193.47.62.44/hls/GFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QVMlMjBNb25hY28lMjB2cyUyME9HQyUyME5pY2U=\",\"type\":\"sp\"}"
+          "name": "LOW SERVER",
+          "link": "http://193.47.62.41/hls/GFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+          "scheme": 0,
+          "api": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63872\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
         "invalid URL"
+      ],
+      [
+        {
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "SD STREAM",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798904849-0-0-f6d4190e2c54bab447cd0e266e0852ca&token=f30ea543ca63b4ad&device=4&platform=rrty|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TW9uemElMjB2cyUyMEFDJTIwTWlsYW4=\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PARAMOUNT+ EN/IT AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "39ecca626783815e0d2734a9bed10a91:7cd5dd8e3100b325fe2c6e57c3d0c2b1",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Premier League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
@@ -3687,32 +4494,123 @@
     "teamBName": "Crystal Palace",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-    "date": "02/01/2027",
-    "time": "15:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:20:00",
     "links": "pro/UHJlbWllciBMZWFndWUtQnJlbnRmb3JkLXZzLUNyeXN0YWwgUGFsYWNlMTc5ODcwNTU0NzczMw.txt",
+    "time": "15:00:00",
+    "date": "02/01/2027",
+    "end_time": "17:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "FUBO SPORTS - AQ",
+      "PlayZTV Live",
+      "HD SERVER",
+      "LOW SERVER"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QnJlbnRmb3JkJTIwdnMlMjBDcnlzdGFsJTIwUGFsYWNl\",\"type\":\"sp\"}"
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+        "scheme": 0,
+        "api": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63876\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW SERVER",
+        "link": "http://193.47.62.41/hls/GFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U3RhZGUlMjBCcmVzdG9pcyUyMHZzJTIwT2x5bXBpcXVlJTIwZGUlMjBNYXJzZWlsbGU=\",\"type\":\"sp\"}"
+          "name": "FUBO SPORTS EN AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "DAZN IT AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "BEIN SPORTS EN AQ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?",
+          "scheme": 0,
+          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SPORT 1 CZ FHD",
+          "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Premier League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
@@ -3720,24 +4618,111 @@
     "teamBName": "Hull City",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/41/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-    "date": "02/01/2027",
-    "time": "15:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:20:00",
     "links": "pro/UHJlbWllciBMZWFndWUtU3VuZGVybGFuZC12cy1IdWxsIENpdHkxNzk4NzA1NTQ3NzM0.txt",
+    "time": "15:00:00",
+    "date": "02/01/2027",
+    "end_time": "17:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "FUBO SPORTS - AQ",
+      "PlayZTV Live",
+      "HD SERVER",
+      "SD STREAM"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U3VuZGVybGFuZCUyMHZzJTIwSHVsbCUyMENpdHk=\",\"type\":\"sp\"}"
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+        "scheme": 0,
+        "api": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63872\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SD STREAM",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798904849-0-0-f6d4190e2c54bab447cd0e266e0852ca&token=f30ea543ca63b4ad&device=4&platform=rrty|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
+          "name": "CBS SPORTS EN AQ ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "scheme": 0,
+          "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZ TV TV+ HD",
+          "link": "https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 405"
+      ],
+      [
+        {
+          "name": "LOW QUALITY",
+          "link": "http://193.47.62.55/hls/J111AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 404"
+      ],
+      [
+        {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VHJveWVzJTIwdnMlMjBTdGFkZSUyMFJlbm5haXM=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=SW50ZXIlMjB2cyUyMFNhc3N1b2xv\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -3768,12 +4753,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VG91bG91c2UlMjB2cyUyMEFuZ2Vycw==\",\"type\":\"sp\"}"
+          "name": "DAZN SPORTS (EN/IT)",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ffgsjok5gc/out/v1/e728d7101d664a3e933670df56342d4c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "6788cfa1b57f970a0f8f4fffaf2b6e70:49c83cdfb5a293d85edc347ea77e3f4b",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -3795,14 +4785,91 @@
     "priority": -1,
     "strokeColor": "#33FFFFFF",
     "link_names": [
-      "BeIN Sports - AQ "
+      "PARAMOUNT+ EN/IT AQ ",
+      "FUBO SPORTS EN AQ ",
+      "DAZN IT AQ ",
+      "BEIN SPORTS EN AQ",
+      "SPORT 1 CZ FHD",
+      "CBS SPORTS EN AQ ",
+      "PlayZ TV TV+ HD",
+      "LOW QUALITY"
     ],
     "_streams": [
       {
-        "name": "BeIN Sports - AQ ",
+        "name": "PARAMOUNT+ EN/IT AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "39ecca626783815e0d2734a9bed10a91:7cd5dd8e3100b325fe2c6e57c3d0c2b1",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "FUBO SPORTS EN AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "DAZN IT AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "BEIN SPORTS EN AQ",
         "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?",
         "scheme": 0,
         "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SPORT 1 CZ FHD",
+        "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "CBS SPORTS EN AQ ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+        "scheme": 0,
+        "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZ TV TV+ HD",
+        "link": "https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW QUALITY",
+        "link": "http://193.47.62.55/hls/J111AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
         "tokenApi": "",
         "hasHeader": false,
         "hasVpnDetection": false,
@@ -3812,10 +4879,10 @@
     "_verified": [
       [
         {
-          "name": "BeIN Sports - AQ",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "name": "PARAMOUNT+ - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd",
           "scheme": 0,
-          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+          "api": "fb54b833400020932e49f2f9c3556bf5:13a39bab91efff809e344045362046c0",
           "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
@@ -3823,6 +4890,104 @@
         },
         true,
         "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rf8snex3nk/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "scheme": 0,
+          "api": "87252f4644c78e30298eb093af222439:300c23682b4782578a5674193db332be",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "BeIN Sports - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "scheme": 0,
+          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PEACOCK TV (ES)",
+          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8ch9zhcuzf/out/v1/fe77d42998584df2901fa43548fa4459/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "450fa1f8856062a80fe917e006d8e458:3c4b313a0c5f3861b54914cce7bdac3a",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "DAZN ITALIA - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd",
+          "scheme": 0,
+          "api": "b9aa6252f5240ad99fc960106fdd87c2:55a5c6fc14f3563d4ab6986340855447",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "CBS NETWORK",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SPORT 1 CZ - AQ",
+          "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "scheme": 0,
+          "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63870\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "invalid URL"
       ]
     ]
   },
@@ -3850,22 +5015,21 @@
     "_verified": [
       [
         {
-          "name": "BeIN Sports - AQ",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "name": "SD STREAM",
+          "link": "http://193.47.62.55/hls/KK111AAAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "scheme": 0,
-          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+          "api": "",
           "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
           "customUa": false
         },
         true,
-        "OK (MPD valid)"
+        "OK (media playlist)"
       ]
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Serie A",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
@@ -3873,16 +5037,127 @@
     "teamBName": "Lazio",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-    "date": "02/01/2027",
-    "time": "14:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "16:20:00",
     "links": "pro/U2VyaWUgQS1GaW9yZW50aW5hLXZzLUxhemlvMTc5ODcwNTczMjQ1OA.txt",
+    "time": "14:00:00",
+    "date": "02/01/2027",
+    "end_time": "16:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "DAZN SPORTS (EN/IT)",
+      "PARAMOUNT+ - AQ",
+      "FUBO SPORTS - AQ",
+      "BeIN Sports - AQ",
+      "PEACOCK TV (ES)",
+      "DAZN ITALIA - AQ",
+      "CBS NETWORK",
+      "SPORT 1 CZ - AQ",
+      "PlayZTV Live",
+      "SD STREAM"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmlvcmVudGluYSUyMHZzJTIwTGF6aW8=\",\"type\":\"sp\"}"
+        "name": "DAZN SPORTS (EN/IT)",
+        "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ffgsjok5gc/out/v1/e728d7101d664a3e933670df56342d4c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "6788cfa1b57f970a0f8f4fffaf2b6e70:49c83cdfb5a293d85edc347ea77e3f4b",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PARAMOUNT+ - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd",
+        "scheme": 0,
+        "api": "fb54b833400020932e49f2f9c3556bf5:13a39bab91efff809e344045362046c0",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rf8snex3nk/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+        "scheme": 0,
+        "api": "87252f4644c78e30298eb093af222439:300c23682b4782578a5674193db332be",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "BeIN Sports - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "scheme": 0,
+        "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PEACOCK TV (ES)",
+        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8ch9zhcuzf/out/v1/fe77d42998584df2901fa43548fa4459/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "450fa1f8856062a80fe917e006d8e458:3c4b313a0c5f3861b54914cce7bdac3a",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "DAZN ITALIA - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd",
+        "scheme": 0,
+        "api": "b9aa6252f5240ad99fc960106fdd87c2:55a5c6fc14f3563d4ab6986340855447",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "CBS NETWORK",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SPORT 1 CZ - AQ",
+        "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "scheme": 0,
+        "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63870\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SD STREAM",
+        "link": "http://193.47.62.55/hls/KK111AAAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
@@ -3890,7 +5165,128 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RXNwYW55b2wlMjB2cyUyMEZDJTIwQmFyY2Vsb25h\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QVMlMjBSb21hJTIwdnMlMjBGcm9zaW5vbmU=\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "DAZN SPORTS (EN/IT)",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/o8h3fhswy7/out/v1/c1ee91c21a2647bb80aa4632df265b65/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "8e917da6e1ac990020ed1198c79afd6b:927cc62bb7cc5668f3b4242ac79d71cb",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd",
+          "scheme": 0,
+          "api": "a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "scheme": 0,
+          "api": "479e7103d0a8629ba0bf1d9d8b3c59f5:066173f713520655ec29cc7fb09958bb",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "DAZN ITALIA - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+          "scheme": 0,
+          "api": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PEACOCK TV (ES)",
+          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tmeijfvwqx/out/v1/472803c0b6f44b1c93fd954625fc71d7/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "3949b7938cc459756cfd96dbf0333769:ccfb4fceadeec260770ea84c9fd82f95",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZTV Live",
+          "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63871\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "HD SERVER",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 403"
+      ],
+      [
+        {
+          "name": "LOW SERVER",
+          "link": "http://193.47.62.55/hls/KK111AAAAAQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (media playlist)"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QVMlMjBNb25hY28lMjB2cyUyME9HQyUyME5pY2U=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -3923,7 +5319,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=UmVhbCUyMFNvY2llZGFkJTIwdnMlMjBPc2FzdW5h\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U3RhZGUlMjBCcmVzdG9pcyUyMHZzJTIwT2x5bXBpcXVlJTIwZGUlMjBNYXJzZWlsbGU=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -3931,7 +5327,6 @@
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Serie A",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
@@ -3939,25 +5334,202 @@
     "teamBName": "Venezia",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/2696/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
-    "date": "02/01/2027",
-    "time": "14:00:00",
-    "end_date": "02/01/2027",
-    "end_time": "16:20:00",
     "links": "pro/U2VyaWUgQS1Ub3Jpbm8tdnMtVmVuZXppYTE3OTg3MDU3MzI0NTg.txt",
+    "time": "14:00:00",
+    "date": "02/01/2027",
+    "end_time": "16:20:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "DAZN SPORTS (EN/IT)",
+      "PARAMOUNT+ - AQ",
+      "FUBO SPORTS - AQ",
+      "DAZN ITALIA - AQ",
+      "PEACOCK TV (ES)",
+      "PlayZTV Live",
+      "HD SERVER",
+      "LOW SERVER"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VG9yaW5vJTIwdnMlMjBWZW5lemlh\",\"type\":\"sp\"}"
+        "name": "DAZN SPORTS (EN/IT)",
+        "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/o8h3fhswy7/out/v1/c1ee91c21a2647bb80aa4632df265b65/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "8e917da6e1ac990020ed1198c79afd6b:927cc62bb7cc5668f3b4242ac79d71cb",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PARAMOUNT+ - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd",
+        "scheme": 0,
+        "api": "a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "FUBO SPORTS - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+        "scheme": 0,
+        "api": "479e7103d0a8629ba0bf1d9d8b3c59f5:066173f713520655ec29cc7fb09958bb",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "DAZN ITALIA - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+        "scheme": 0,
+        "api": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PEACOCK TV (ES)",
+        "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tmeijfvwqx/out/v1/472803c0b6f44b1c93fd954625fc71d7/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "3949b7938cc459756cfd96dbf0333769:ccfb4fceadeec260770ea84c9fd82f95",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PlayZTV Live",
+        "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63871\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW SERVER",
+        "link": "http://193.47.62.55/hls/KK111AAAAAQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "LALIGA HYPEMOTION ES - AQ ",
-          "link": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VHJveWVzJTIwdnMlMjBTdGFkZSUyMFJlbm5haXM=\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VG91bG91c2UlMjB2cyUyMEFuZ2Vycw==\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "BeIN Sports - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "scheme": 0,
-          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "TSN SPORTS +",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "scheme": 0,
+          "api": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "DAZN [Multi Audio]",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "BeIN Sports - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "scheme": 0,
+          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "D SPORTS FHD",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "CAZE TV FHD",
+          "link": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6",
           "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
@@ -3992,17 +5564,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
+          "name": "beIN LaLiga FHD",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "scheme": 0,
-          "api": "",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RWliYXIlMjB2cyUyMFJlYWwlMjBTb2NpZWRhZCUyMEI=\",\"type\":\"sp\"}",
+          "api": "14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305",
+          "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
           "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -4030,12 +5602,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=R2lyb25hJTIwRkMlMjB2cyUyMENFJTIwU2FiYWRlbGw=\",\"type\":\"sp\"}"
+          "name": "ESPN DEPORTES HD",
+          "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "scheme": 0,
+          "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -4063,12 +5640,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=R3JhbmFkYSUyMHZzJTIwQWxtZXIlQzMlQURh\",\"type\":\"sp\"}"
+          "name": "TAPMAD - AQ",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "invalid URL"
+        "HTTP 403"
       ]
     ]
   },
@@ -4096,12 +5678,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=UmVhbCUyMFZhbGxhZG9saWQlMjB2cyUyMEJ1cmdvcyUyMENsdWIlMjBkZSUyMEYlQzMlQkF0Ym9s\",\"type\":\"sp\"}"
+          "name": "ESPN DEPORTES ALT",
+          "link": "https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "invalid URL"
+        "HTTP 405"
       ]
     ]
   },
@@ -4123,7 +5710,8 @@
     "priority": -1,
     "strokeColor": "#33FFFFFF",
     "link_names": [
-      "BeIN Sports - AQ"
+      "BeIN Sports - AQ",
+      "TSN SPORTS +"
     ],
     "_streams": [
       {
@@ -4135,22 +5723,46 @@
         "hasHeader": false,
         "hasVpnDetection": false,
         "customUa": false
+      },
+      {
+        "name": "TSN SPORTS +",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+        "scheme": 0,
+        "api": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "SKY TENNIS AQ",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "name": "HD QUALITY",
+          "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty",
           "scheme": 0,
-          "api": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f",
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 403"
+      ],
+      [
+        {
+          "name": "LOW QUALITY",
+          "link": "http://193.47.62.55/hls/KK111AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "scheme": 0,
+          "api": "",
           "tokenApi": "",
           "hasHeader": false,
           "hasVpnDetection": false,
           "customUa": false
         },
         true,
-        "OK (MPD valid)"
+        "OK (media playlist)"
       ]
     ]
   },
@@ -4172,9 +5784,28 @@
     "priority": -1,
     "strokeColor": "#33FFFFFF",
     "link_names": [
-      "BeIN Sports - AQ"
+      "DAZN [Multi Audio]",
+      "BeIN Sports - AQ",
+      "D SPORTS FHD",
+      "CAZE TV FHD",
+      "beIN LaLiga FHD",
+      "ESPN DEPORTES HD",
+      "TAPMAD - AQ",
+      "ESPN DEPORTES ALT",
+      "HD QUALITY",
+      "LOW QUALITY"
     ],
     "_streams": [
+      {
+        "name": "DAZN [Multi Audio]",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
       {
         "name": "BeIN Sports - AQ",
         "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -4184,9 +5815,181 @@
         "hasHeader": false,
         "hasVpnDetection": false,
         "customUa": false
+      },
+      {
+        "name": "D SPORTS FHD",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "CAZE TV FHD",
+        "link": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "beIN LaLiga FHD",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "ESPN DEPORTES HD",
+        "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+        "scheme": 0,
+        "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "TAPMAD - AQ",
+        "link": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "ESPN DEPORTES ALT",
+        "link": "https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD QUALITY",
+        "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "LOW QUALITY",
+        "link": "http://193.47.62.55/hls/KK111AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RXNwYW55b2wlMjB2cyUyMEZDJTIwQmFyY2Vsb25h\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=UmVhbCUyMFNvY2llZGFkJTIwdnMlMjBPc2FzdW5h\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "LALIGA HYPEMOTION ES - AQ ",
+          "link": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "scheme": 0,
+          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RWliYXIlMjB2cyUyMFJlYWwlMjBTb2NpZWRhZCUyMEI=\",\"type\":\"sp\"}",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "LALIGA HYPEMOTION ES - AQ ",
+          "link": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "scheme": 0,
+          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=R3JhbmFkYSUyMHZzJTIwQWxtZXIlQzMlQURh\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=UmVhbCUyMFZhbGxhZG9saWQlMjB2cyUyMEJ1cmdvcyUyMENsdWIlMjBkZSUyMEYlQzMlQkF0Ym9s\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "SKY TENNIS AQ",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        true,
+        "OK (MPD valid)"
+      ],
       [
         {
           "name": "SKY TOP EVENT AQ",
@@ -4200,6 +6003,20 @@
         },
         true,
         "OK (MPD valid)"
+      ],
+      [
+        {
+          "name": "SONYLIV ENG - AQ",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a",
+          "audio": "",
+          "tag": "----no---",
+          "scheme": 0,
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "HTTP 403"
       ]
     ]
   },
@@ -4227,8 +6044,8 @@
     "_verified": [
       [
         {
-          "name": "SONYLIV ENG - AQ",
-          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a",
+          "name": "SD STREAM",
+          "link": "http://193.47.62.50/hls/BUUUAAAAFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "audio": "",
           "tag": "----no---",
           "scheme": 0,
@@ -4237,7 +6054,7 @@
           "customUa": false
         },
         false,
-        "HTTP 403"
+        "HTTP 404"
       ]
     ]
   },
@@ -4265,17 +6082,12 @@
     "_verified": [
       [
         {
-          "name": "SD STREAM",
-          "link": "http://193.47.62.50/hls/BUUUAAAAFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "audio": "",
-          "tag": "----no---",
-          "scheme": 0,
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2FuYWRhJTIwVTIwJTIwdnMlMjBTbG92YWtpYSUyMFUyMA==\",\"type\":\"sp\"}"
         },
-        true,
-        "OK (media playlist)"
+        false,
+        "invalid URL"
       ]
     ]
   },
@@ -4325,36 +6137,25 @@
     "_verified": [
       [
         {
-          "name": "FANCODE AQ ",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "scheme": 0,
-          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Tm9yd2F5JTIwVTIwJTIwdnMlMjBHZXJtYW55JTIwVTIw\",\"type\":\"sp\"}"
         },
-        true,
-        "OK (MPD valid)"
+        false,
+        "invalid URL"
       ],
       [
         {
-          "name": "SKY SPORTS - AQ",
-          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q3plY2hpYSUyMFUyMCUyMHZzJTIwU3dlZGVuJTIwVTIw\",\"type\":\"sp\"}"
         },
-        true,
-        "OK (master+variant+segment)"
+        false,
+        "invalid URL"
       ]
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "LaLiga 2",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
@@ -4362,32 +6163,39 @@
     "teamBName": "CE Sabadell",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-    "date": "02/01/2027",
-    "time": "15:15:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:35:00",
     "links": "pro/TGFMaWdhIDItR2lyb25hIEZDLXZzLUNFIFNhYmFkZWxsMTc5ODcwNjEwMTM3Mw.txt",
+    "time": "15:15:00",
+    "date": "02/01/2027",
+    "end_time": "17:35:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "LALIGA HYPEMOTION ES - AQ "
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=R2lyb25hJTIwRkMlMjB2cyUyMENFJTIwU2FiYWRlbGw=\",\"type\":\"sp\"}"
+        "name": "LALIGA HYPEMOTION ES - AQ ",
+        "link": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "scheme": 0,
+        "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
       [
         {
-          "name": "KAYO PPV AQ",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-          "scheme": 0,
-          "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VVNBJTIwVTIwJTIwdnMlMjBMYXR2aWElMjBVMjA=\",\"type\":\"sp\"}"
         },
-        true,
-        "OK (MPD valid)"
+        false,
+        "invalid URL"
       ]
     ]
   },
@@ -4415,17 +6223,12 @@
     "_verified": [
       [
         {
-          "name": "WILLOW S2 - AQ",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-          "scheme": 0,
-          "api": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmlubGFuZCUyMFUyMCUyMHZzJTIwU3dpdHplcmxhbmQlMjBVMjA=\",\"type\":\"sp\"}"
         },
         false,
-        "HTTP 403"
+        "invalid URL"
       ]
     ]
   },
@@ -4453,17 +6256,12 @@
     "_verified": [
       [
         {
-          "name": "TAPMAD - AQ",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TG9zJTIwQW5nZWxlcyUyMENoYXJnZXJzJTIwdnMlMjBLYW5zYXMlMjBDaXR5JTIwQ2hpZWZz\",\"type\":\"sp\"}"
         },
         false,
-        "HTTP 403"
+        "invalid URL"
       ]
     ]
   },
@@ -4535,262 +6333,6 @@
     "_verified": [
       [
         {
-          "name": "PTV SPORTS HD",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
-        },
-        true,
-        "OK (master+variant+segment)"
-      ],
-      [
-        {
-          "name": "EUROSPORT EN AQ ",
-          "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
-        },
-        true,
-        "OK (master+variant+segment)"
-      ],
-      [
-        {
-          "name": "TEN SPORTS HD",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
-        },
-        true,
-        "OK (master+variant+segment)"
-      ],
-      [
-        {
-          "name": "SandBrix - HD",
-          "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
-        },
-        false,
-        "<urlopen error [Errno -2] Name or service not know"
-      ]
-    ]
-  },
-  {
-    "category": "Cricket",
-    "eventName": "Big Bash League",
-    "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "teamAName": "Sydney Thunder",
-    "teamBName": "Perth Scorchers",
-    "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-    "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-    "links": "pro/QmlnIEJhc2ggTGVhZ3VlLVN5ZG5leSBUaHVuZGVyLXZzLVBlcnRoIFNjb3JjaGVyczE3OTg4MDUyODg4MTI.txt",
-    "time": "08:15:00",
-    "date": "02/01/2027",
-    "visible": true,
-    "isHot": false,
-    "priority": -1,
-    "strokeColor": "#33FFFFFF",
-    "link_names": [
-      "FANCODE AQ ",
-      "SKY SPORTS - AQ",
-      "KAYO PPV AQ",
-      "WILLOW S2 - AQ",
-      "TAPMAD - AQ",
-      "PTV SPORTS HD",
-      "EUROSPORT EN AQ ",
-      "TEN SPORTS HD",
-      "SandBrix - HD",
-      "SD STREAM"
-    ],
-    "_streams": [
-      {
-        "name": "FANCODE AQ ",
-        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "scheme": 0,
-        "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "SKY SPORTS - AQ",
-        "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "KAYO PPV AQ",
-        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-        "scheme": 0,
-        "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "WILLOW S2 - AQ",
-        "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-        "scheme": 0,
-        "api": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "TAPMAD - AQ",
-        "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "PTV SPORTS HD",
-        "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "EUROSPORT EN AQ ",
-        "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "TEN SPORTS HD",
-        "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "SandBrix - HD",
-        "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      },
-      {
-        "name": "SD STREAM",
-        "link": "http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-        "scheme": 0,
-        "api": "",
-        "tokenApi": "",
-        "hasHeader": false,
-        "hasVpnDetection": false,
-        "customUa": false
-      }
-    ],
-    "_verified": [
-      [
-        {
-          "name": "SD STREAM",
-          "link": "http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "scheme": 0,
-          "api": "",
-          "tokenApi": "",
-          "hasHeader": false,
-          "hasVpnDetection": false,
-          "customUa": false
-        },
-        false,
-        "HTTP 404"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2FuYWRhJTIwVTIwJTIwdnMlMjBTbG92YWtpYSUyMFUyMA==\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Tm9yd2F5JTIwVTIwJTIwdnMlMjBHZXJtYW55JTIwVTIw\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q3plY2hpYSUyMFUyMCUyMHZzJTIwU3dlZGVuJTIwVTIw\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VVNBJTIwVTIwJTIwdnMlMjBMYXR2aWElMjBVMjA=\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmlubGFuZCUyMFUyMCUyMHZzJTIwU3dpdHplcmxhbmQlMjBVMjA=\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TG9zJTIwQW5nZWxlcyUyMENoYXJnZXJzJTIwdnMlMjBLYW5zYXMlMjBDaXR5JTIwQ2hpZWZz\",\"type\":\"sp\"}"
-        },
-        false,
-        "invalid URL"
-      ],
-      [
-        {
           "name": "PlayZ TV Live",
           "link": "Ok",
           "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=SmFja3NvbnZpbGxlJTIwSmFndWFycyUyMHZzJTIwV2FzaGluZ3RvbiUyMENvbW1hbmRlcnM=\",\"type\":\"sp\"}"
@@ -4812,6 +6354,15 @@
           "name": "PlayZ TV Live",
           "link": "Ok",
           "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TG91aXNpYW5hJTIwVGVjaCUyMEJ1bGxkb2dzJTIwdnMlMjBNZW1waGlzJTIwVGlnZXJz\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TFNVJTIwVGlnZXJzJTIwdnMlMjBJb3dhJTIwU3RhdGUlMjBDeWNsb25lcw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -4842,7 +6393,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TFNVJTIwVGlnZXJzJTIwdnMlMjBJb3dhJTIwU3RhdGUlMjBDeWNsb25lcw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Tm9ydGglMjBEYWtvdGElMjBTdGF0ZSUyMEJpc29uJTIwdnMlMjBPaGlvJTIwQm9iY2F0cw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -4873,7 +6424,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Tm9ydGglMjBEYWtvdGElMjBTdGF0ZSUyMEJpc29uJTIwdnMlMjBPaGlvJTIwQm9iY2F0cw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U3BvcnRpbmclMjBDUCUyMHZzJTIwU2FudGElMjBDbGFyYQ==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -4902,12 +6453,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U3BvcnRpbmclMjBDUCUyMHZzJTIwU2FudGElMjBDbGFyYQ==\",\"type\":\"sp\"}"
+          "name": "Sportdigital FUSSBALL",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "scheme": 0,
+          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -4933,12 +6489,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGlyaXlhaCUyMHZzJTIwQWwtU2hhYmFi\",\"type\":\"sp\"}"
+          "name": "HD SERVER",
+          "link": "https://live1080.nyxelledgepipeline.com/live/channel17.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "invalid URL"
+        "The read operation timed out"
       ]
     ]
   },
@@ -4964,12 +6525,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QWwtUWFkc2lhaCUyMHZzJTIwQWwtS2hhbGVlag==\",\"type\":\"sp\"}"
+          "name": "SD STREAM",
+          "link": "http://193.47.62.55/hls/U666AAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "invalid URL"
+        "HTTP 404"
       ]
     ]
   },
@@ -4999,7 +6565,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QWwlMjBGYWlzYWx5JTIwdnMlMjBBbC1SaXlhZGg=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QWwtUWFkc2lhaCUyMHZzJTIwQWwtS2hhbGVlag==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5030,12 +6596,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2hpY2FnbyUyMEJ1bGxzJTIwdnMlMjBMb3MlMjBBbmdlbGVzJTIwTGFrZXJz\",\"type\":\"sp\"}"
+          "name": "HD SERVER",
+          "link": "https://live1080.nyxelledgepipeline.com/live/channel13.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (media playlist)"
       ]
     ]
   },
@@ -5063,12 +6634,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=UGhvZW5peCUyMFN1bnMlMjB2cyUyMFNhY3JhbWVudG8lMjBLaW5ncw==\",\"type\":\"sp\"}"
+          "name": "SD STREAM",
+          "link": "http://193.47.62.55/hls/KK111AAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (media playlist)"
       ]
     ]
   },
@@ -5098,7 +6674,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=R29sZGVuJTIwU3RhdGUlMjBXYXJyaW9ycyUyMHZzJTIwQnJvb2tseW4lMjBOZXRz\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2hpY2FnbyUyMEJ1bGxzJTIwdnMlMjBMb3MlMjBBbmdlbGVzJTIwTGFrZXJz\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5131,7 +6707,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2hhcmxvdHRlJTIwSG9ybmV0cyUyMHZzJTIwQ2xldmVsYW5kJTIwQ2F2YWxpZXJz\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=UGhvZW5peCUyMFN1bnMlMjB2cyUyMFNhY3JhbWVudG8lMjBLaW5ncw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5164,7 +6740,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QXRsYW50YSUyMEhhd2tzJTIwdnMlMjBEYWxsYXMlMjBNYXZlcmlja3M=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=R29sZGVuJTIwU3RhdGUlMjBXYXJyaW9ycyUyMHZzJTIwQnJvb2tseW4lMjBOZXRz\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5197,7 +6773,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGVudmVyJTIwTnVnZ2V0cyUyMHZzJTIwTmV3JTIwWW9yayUyMEtuaWNrcw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2hhcmxvdHRlJTIwSG9ybmV0cyUyMHZzJTIwQ2xldmVsYW5kJTIwQ2F2YWxpZXJz\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5205,7 +6781,6 @@
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Saudi Pro League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
@@ -5213,19 +6788,71 @@
     "teamBName": "Al-Shabab",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/853574/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-    "date": "02/01/2027",
-    "time": "14:55:00",
-    "end_date": "02/01/2027",
-    "end_time": "17:15:00",
     "links": "pro/U2F1ZGkgUHJvIExlYWd1ZS1EaXJpeWFoLXZzLUFsLVNoYWJhYjE3OTg4NzA4MTM2MjI.txt",
+    "time": "14:55:00",
+    "date": "02/01/2027",
+    "end_time": "17:15:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "Sportdigital FUSSBALL",
+      "HD SERVER",
+      "SD STREAM"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGlyaXlhaCUyMHZzJTIwQWwtU2hhYmFi\",\"type\":\"sp\"}"
+        "name": "Sportdigital FUSSBALL",
+        "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+        "scheme": 0,
+        "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "HD SERVER",
+        "link": "https://live1080.nyxelledgepipeline.com/live/channel17.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SD STREAM",
+        "link": "http://193.47.62.55/hls/U666AAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QXRsYW50YSUyMEhhd2tzJTIwdnMlMjBEYWxsYXMlMjBNYXZlcmlja3M=\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGVudmVyJTIwTnVnZ2V0cyUyMHZzJTIwTmV3JTIwWW9yayUyMEtuaWNrcw==\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
       [
         {
           "name": "PlayZ TV Live",
@@ -5271,7 +6898,6 @@
     ]
   },
   {
-    "visible": true,
     "category": "Football",
     "eventName": "Saudi Pro League",
     "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
@@ -5279,16 +6905,39 @@
     "teamBName": "Al-Riyadh",
     "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
     "teamBFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-    "date": "02/01/2027",
-    "time": "13:30:00",
-    "end_date": "02/01/2027",
-    "end_time": "15:50:00",
     "links": "pro/U2F1ZGkgUHJvIExlYWd1ZS1BbCBGYWlzYWx5LXZzLUFsLVJpeWFkaDE3OTg4NzA4MTM2MjI.txt",
+    "time": "13:30:00",
+    "date": "02/01/2027",
+    "end_time": "15:50:00",
+    "end_date": "02/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "HD SERVER",
+      "SD STREAM"
+    ],
     "_streams": [
       {
-        "name": "PlayZ TV Live",
-        "link": "Ok",
-        "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=QWwlMjBGYWlzYWx5JTIwdnMlMjBBbC1SaXlhZGg=\",\"type\":\"sp\"}"
+        "name": "HD SERVER",
+        "link": "https://live1080.nyxelledgepipeline.com/live/channel13.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SD STREAM",
+        "link": "http://193.47.62.55/hls/KK111AAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
       }
     ],
     "_verified": [
@@ -5297,6 +6946,15 @@
           "name": "PlayZ TV Live",
           "link": "Ok",
           "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TmV3JTIwT3JsZWFucyUyMFBlbGljYW5zJTIwdnMlMjBNaWFtaSUyMEhlYXQ=\",\"type\":\"sp\"}"
+        },
+        false,
+        "invalid URL"
+      ],
+      [
+        {
+          "name": "PlayZ TV Live",
+          "link": "Ok",
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=T2tsYWhvbWElMjBDaXR5JTIwVGh1bmRlciUyMHZzJTIwVXRhaCUyMEpheno=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5329,7 +6987,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=T2tsYWhvbWElMjBDaXR5JTIwVGh1bmRlciUyMHZzJTIwVXRhaCUyMEpheno=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VXRhaCUyME1hbW1vdGglMjB2cyUyMFZhbmNvdXZlciUyMENhbnVja3M=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5362,7 +7020,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VXRhaCUyME1hbW1vdGglMjB2cyUyMFZhbmNvdXZlciUyMENhbnVja3M=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TG9zJTIwQW5nZWxlcyUyMEtpbmdzJTIwdnMlMjBOZXclMjBKZXJzZXklMjBEZXZpbHM=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5395,7 +7053,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TG9zJTIwQW5nZWxlcyUyMEtpbmdzJTIwdnMlMjBOZXclMjBKZXJzZXklMjBEZXZpbHM=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VGFtcGElMjBCYXklMjBMaWdodG5pbmclMjB2cyUyMEJ1ZmZhbG8lMjBTYWJyZXM=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5428,7 +7086,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VGFtcGElMjBCYXklMjBMaWdodG5pbmclMjB2cyUyMEJ1ZmZhbG8lMjBTYWJyZXM=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U2VhdHRsZSUyMEtyYWtlbiUyMHZzJTIwTmV3JTIwWW9yayUyMElzbGFuZGVycw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5461,7 +7119,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U2VhdHRsZSUyMEtyYWtlbiUyMHZzJTIwTmV3JTIwWW9yayUyMElzbGFuZGVycw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2Fyb2xpbmElMjBIdXJyaWNhbmVzJTIwdnMlMjBOYXNodmlsbGUlMjBQcmVkYXRvcnM=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5494,7 +7152,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q2Fyb2xpbmElMjBIdXJyaWNhbmVzJTIwdnMlMjBOYXNodmlsbGUlMjBQcmVkYXRvcnM=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGFsbGFzJTIwU3RhcnMlMjB2cyUyMENoaWNhZ28lMjBCbGFja2hhd2tz\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5527,7 +7185,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGFsbGFzJTIwU3RhcnMlMjB2cyUyMENoaWNhZ28lMjBCbGFja2hhd2tz\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5560,7 +7218,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TWlubmVzb3RhJTIwV2lsZCUyMHZzJTIwU3QuJTIwTG91aXMlMjBCbHVlcw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5593,7 +7251,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TWlubmVzb3RhJTIwV2lsZCUyMHZzJTIwU3QuJTIwTG91aXMlMjBCbHVlcw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmxvcmlkYSUyMFBhbnRoZXJzJTIwdnMlMjBNb250ciVDMyVBOWFsJTIwQ2FuYWRpZW5z\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5626,7 +7284,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmxvcmlkYSUyMFBhbnRoZXJzJTIwdnMlMjBNb250ciVDMyVBOWFsJTIwQ2FuYWRpZW5z\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBFZG1vbnRvbiUyME9pbGVycw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5657,7 +7315,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBFZG1vbnRvbiUyME9pbGVycw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=V2FzaGluZ3RvbiUyMENhcGl0YWxzJTIwdnMlMjBPdHRhd2ElMjBTZW5hdG9ycw==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5688,7 +7346,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=V2FzaGluZ3RvbiUyMENhcGl0YWxzJTIwdnMlMjBPdHRhd2ElMjBTZW5hdG9ycw==\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U2FuJTIwSm9zZSUyMFNoYXJrcyUyMHZzJTIwVG9yb250byUyME1hcGxlJTIwTGVhZnM=\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5719,7 +7377,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U2FuJTIwSm9zZSUyMFNoYXJrcyUyMHZzJTIwVG9yb250byUyME1hcGxlJTIwTGVhZnM=\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=V2lubmlwZWclMjBKZXRzJTIwdnMlMjBDYWxnYXJ5JTIwRmxhbWVz\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5750,7 +7408,7 @@
         {
           "name": "PlayZ TV Live",
           "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=V2lubmlwZWclMjBKZXRzJTIwdnMlMjBDYWxnYXJ5JTIwRmxhbWVz\",\"type\":\"sp\"}"
+          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VmVnYXMlMjBHb2xkZW4lMjBLbmlnaHRzJTIwdnMlMjBDb2xvcmFkbyUyMEF2YWxhbmNoZQ==\",\"type\":\"sp\"}"
         },
         false,
         "invalid URL"
@@ -5779,12 +7437,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VmVnYXMlMjBHb2xkZW4lMjBLbmlnaHRzJTIwdnMlMjBDb2xvcmFkbyUyMEF2YWxhbmNoZQ==\",\"type\":\"sp\"}"
+          "name": "KAYO PPV AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "scheme": 0,
+          "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "invalid URL"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -5810,12 +7473,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGFsbGFzJTIwU3RhcnMlMjB2cyUyMENoaWNhZ28lMjBCbGFja2hhd2tz\",\"type\":\"sp\"}"
+          "name": "WILLOW - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "scheme": 0,
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "no result"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -5841,12 +7509,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z\",\"type\":\"sp\"}"
+          "name": "WILLOW S2 - AQ",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "scheme": 0,
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "no result"
+        true,
+        "OK (MPD valid)"
       ]
     ]
   },
@@ -5872,12 +7545,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=TWlubmVzb3RhJTIwV2lsZCUyMHZzJTIwU3QuJTIwTG91aXMlMjBCbHVlcw==\",\"type\":\"sp\"}"
+          "name": "EUROSPORT EN AQ ",
+          "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "no result"
+        true,
+        "OK (master+variant+segment)"
       ]
     ]
   },
@@ -5903,12 +7581,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RmxvcmlkYSUyMFBhbnRoZXJzJTIwdnMlMjBNb250ciVDMyVBOWFsJTIwQ2FuYWRpZW5z\",\"type\":\"sp\"}"
+          "name": "TAPMAD - AQ",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "no result"
+        "HTTP 403"
       ]
     ]
   },
@@ -5934,12 +7617,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBFZG1vbnRvbiUyME9pbGVycw==\",\"type\":\"sp\"}"
+          "name": "PTV SPORTS HD",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "no result"
+        true,
+        "OK (master+variant+segment)"
       ]
     ]
   },
@@ -5965,12 +7653,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=V2FzaGluZ3RvbiUyMENhcGl0YWxzJTIwdnMlMjBPdHRhd2ElMjBTZW5hdG9ycw==\",\"type\":\"sp\"}"
+          "name": "TEN SPORTS HD",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
-        false,
-        "no result"
+        true,
+        "OK (master+variant+segment)"
       ]
     ]
   },
@@ -5996,12 +7689,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=U2FuJTIwSm9zZSUyMFNoYXJrcyUyMHZzJTIwVG9yb250byUyME1hcGxlJTIwTGVhZnM=\",\"type\":\"sp\"}"
+          "name": "SandBrix - HD",
+          "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "no result"
+        "<urlopen error [Errno -2] Name or service not know"
       ]
     ]
   },
@@ -6027,12 +7725,17 @@
     "_verified": [
       [
         {
-          "name": "PlayZ TV Live",
-          "link": "Ok",
-          "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=V2lubmlwZWclMjBKZXRzJTIwdnMlMjBDYWxnYXJ5JTIwRmxhbWVz\",\"type\":\"sp\"}"
+          "name": "SD STREAM",
+          "link": "http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
-        "no result"
+        "HTTP 404"
       ]
     ]
   },
@@ -6061,6 +7764,253 @@
           "name": "PlayZ TV Live",
           "link": "Ok",
           "tokenApi": "{\"url\":\"Ok\",\"api\":\"https:\\/\\/ppv.ppprb.workers.dev\\/?q=VmVnYXMlMjBHb2xkZW4lMjBLbmlnaHRzJTIwdnMlMjBDb2xvcmFkbyUyMEF2YWxhbmNoZQ==\",\"type\":\"sp\"}"
+        },
+        false,
+        "no result"
+      ]
+    ]
+  },
+  {
+    "category": "Cricket",
+    "eventName": "Big Bash League",
+    "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "teamAName": "Sydney Sixers",
+    "teamBName": "Adelaide Strikers",
+    "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+    "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+    "links": "pro/QmlnIEJhc2ggTGVhZ3VlLVN5ZG5leSBTaXhlcnMtdnMtQWRlbGFpZGUgU3RyaWtlcnMxNzk4ODkxNDA1NTEx.txt",
+    "time": "08:15:00",
+    "date": "03/01/2027",
+    "visible": true,
+    "isHot": false,
+    "priority": -1,
+    "strokeColor": "#33FFFFFF",
+    "link_names": [
+      "KAYO PPV AQ",
+      "WILLOW - AQ",
+      "WILLOW S2 - AQ",
+      "EUROSPORT EN AQ ",
+      "TAPMAD - AQ",
+      "PTV SPORTS HD",
+      "TEN SPORTS HD",
+      "SandBrix - HD",
+      "SD STREAM"
+    ],
+    "_streams": [
+      {
+        "name": "KAYO PPV AQ",
+        "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+        "scheme": 0,
+        "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "WILLOW - AQ",
+        "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "scheme": 0,
+        "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "WILLOW S2 - AQ",
+        "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "scheme": 0,
+        "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "EUROSPORT EN AQ ",
+        "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "TAPMAD - AQ",
+        "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "PTV SPORTS HD",
+        "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "TEN SPORTS HD",
+        "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SandBrix - HD",
+        "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      },
+      {
+        "name": "SD STREAM",
+        "link": "http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "scheme": 0,
+        "api": "",
+        "tokenApi": "",
+        "hasHeader": false,
+        "hasVpnDetection": false,
+        "customUa": false
+      }
+    ],
+    "_verified": [
+      [
+        {
+          "name": "KAYO PPV AQ",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "scheme": 0,
+          "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "WILLOW - AQ",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "scheme": 0,
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "WILLOW S2 - AQ",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "scheme": 0,
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "EUROSPORT EN AQ ",
+          "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "TAPMAD - AQ",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "PTV SPORTS HD",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "TEN SPORTS HD",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "SandBrix - HD",
+          "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
+        },
+        false,
+        "no result"
+      ],
+      [
+        {
+          "name": "SD STREAM",
+          "link": "http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "scheme": 0,
+          "api": "",
+          "tokenApi": "",
+          "hasHeader": false,
+          "hasVpnDetection": false,
+          "customUa": false
         },
         false,
         "no result"

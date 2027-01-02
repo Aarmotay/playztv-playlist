@@ -1,11 +1,23 @@
 #EXTM3U
 # PlayZ TV Auto-Updated Playlist
-# Generated: 2027-01-02T13:28:44.645552+06:00
+# Generated: 2027-01-02T21:03:02.819194+06:00
 # App version: 9
 # Telegram: https://t.me/playztv
 # Mode: HLS-only (Televizo-friendly)
 # Filter: live | Unverified: included
-# Total entries: 1
+# Total entries: 5
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football | Eibar vs Real Sociedad B",🔴 ✓ Server 1 | Eibar vs Real Sociedad B | PlayZ TV Live
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football | Troyes vs Stade Rennais",🔴 ✗ Server 1 | Troyes vs Stade Rennais | Server 1
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Espanyol vs FC Barcelona",🔴 ✗ Server 1 | Espanyol vs FC Barcelona | Server 1
+http://193.47.62.50/hls/BUUUAAAAFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Hockey | Finland U20 vs Switzerland U20",🔴 ✗ Server 1 | Finland U20 vs Switzerland U20 | Server 1
+http://193.47.62.55/hls/U666AAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Florida Panthers vs Montréal Canadiens",🔴 ✗ Server 1 | Florida Panthers vs Montréal Canadiens | Server 1
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Detroit Red Wings vs Edmonton Oilers",🔴 ✓ Server 1 | Detroit Red Wings vs Edmonton Oilers | Server 1
+https://live.msnetworks.net/ptv-sports/master.m3u8

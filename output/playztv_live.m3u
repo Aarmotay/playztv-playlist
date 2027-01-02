@@ -1,11 +1,11 @@
 #EXTM3U
 # PlayZ TV Auto-Updated Playlist
-# Generated: 2027-01-02T13:28:44.644710+06:00
+# Generated: 2027-01-02T21:03:02.818322+06:00
 # App version: 9
 # Telegram: https://t.me/playztv
 # Mode: HLS-only (Televizo-friendly)
 # Filter: live | Unverified: excluded
 # Total entries: 1
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football | Eibar vs Real Sociedad B",🔴 ✓ Server 1 | Eibar vs Real Sociedad B | PlayZ TV Live
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Detroit Red Wings vs Edmonton Oilers",🔴 ✓ Server 1 | Detroit Red Wings vs Edmonton Oilers | Server 1
+https://live.msnetworks.net/ptv-sports/master.m3u8

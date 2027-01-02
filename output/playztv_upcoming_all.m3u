@@ -1,11 +1,11 @@
 #EXTM3U
 # PlayZ TV Auto-Updated Playlist
-# Generated: 2027-01-02T13:28:44.647283+06:00
+# Generated: 2027-01-02T21:03:02.821155+06:00
 # App version: 9
 # Telegram: https://t.me/playztv
 # Mode: HLS-only (Televizo-friendly)
 # Filter: upcoming | Unverified: included
-# Total entries: 30
+# Total entries: 44
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="WWE | DYNAMITE vs DYNAMITE ",⏳ ✗ Server 1 | DYNAMITE vs DYNAMITE  | WWE LIVE FHD
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
@@ -88,11 +88,53 @@ https://gateway33.vaughnsoft.net/vl/samm44.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="WWE | COLLISION vs COLLISION ",⏳ ✗ Server 3 | COLLISION vs COLLISION  | EUROSPORT - AQ 
 http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Espanyol vs FC Barcelona",⏳ ✗ Server 1 | Espanyol vs FC Barcelona | Server 1
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
+#EXTINF:-1 tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Cricket | D3 Trophy T20 vs D3 Trophy T20",⏳ ✓ Server 1 | D3 Trophy T20 vs D3 Trophy T20 | T SPORTS - AQ
+https://dovomin.cyou/web713?x=.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football | Real Sociedad vs Osasuna",⏳ ✓ Server 1 | Real Sociedad vs Osasuna | Server 1
-http://193.47.62.50/hls/BUUUAAAAFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark" group-title="Cricket | Sunrisers Eastern Cape vs Pretoria Capitals",⏳ ✓ Server 1 | Sunrisers Eastern Cape vs Pretoria Capitals | Server 1
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football | Real Valladolid vs Burgos Club de Fútbol",⏳ ✗ Server 1 | Real Valladolid vs Burgos Club de Fútbol | Server 1
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark" group-title="Cricket | Royal Challengers Bengaluru vs Mumbai Indians",⏳ ✓ Server 1 | Royal Challengers Bengaluru vs Mumbai Indians | Server 1
+http://193.47.62.44/hls/GFFFAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark" group-title="Cricket | India vs Zimbabwe",⏳ ✓ Server 1 | India vs Zimbabwe | Server 1
+https://dovomin.cyou/web715?x=.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Football | Inter vs Sassuolo",⏳ ✓ Server 1 | Inter vs Sassuolo | Server 1
+http://193.47.62.55/hls/KK111AAAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Hockey | USA U20 vs Latvia U20",⏳ ✗ Server 1 | USA U20 vs Latvia U20 | Server 1
+https://live1080.nyxelledgepipeline.com/live/channel17.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football | Jacksonville Jaguars vs Washington Commanders",⏳ ✓ Server 1 | Jacksonville Jaguars vs Washington Commanders | Server 1
+https://live1080.nyxelledgepipeline.com/live/channel13.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Minnesota Wild vs St. Louis Blues",⏳ ✓ Server 1 | Minnesota Wild vs St. Louis Blues | Server 1
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Washington Capitals vs Ottawa Senators",⏳ ✓ Server 1 | Washington Capitals vs Ottawa Senators | Server 1
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | San Jose Sharks vs Toronto Maple Leafs",⏳ ✗ Server 1 | San Jose Sharks vs Toronto Maple Leafs | Server 1
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Hockey | Winnipeg Jets vs Calgary Flames",⏳ ✗ Server 1 | Winnipeg Jets vs Calgary Flames | Server 1
+http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket | Sydney Sixers vs Adelaide Strikers",⏳ ✗ Server 1 | Sydney Sixers vs Adelaide Strikers | EUROSPORT EN AQ 
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket | Sydney Sixers vs Adelaide Strikers",⏳ ✗ Server 2 | Sydney Sixers vs Adelaide Strikers | TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket | Sydney Sixers vs Adelaide Strikers",⏳ ✗ Server 3 | Sydney Sixers vs Adelaide Strikers | PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket | Sydney Sixers vs Adelaide Strikers",⏳ ✗ Server 4 | Sydney Sixers vs Adelaide Strikers | TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket | Sydney Sixers vs Adelaide Strikers",⏳ ✗ Server 5 | Sydney Sixers vs Adelaide Strikers | SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket | Sydney Sixers vs Adelaide Strikers",⏳ ✗ Server 6 | Sydney Sixers vs Adelaide Strikers | SD STREAM
+http://193.47.62.50/hls/SSSSAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
